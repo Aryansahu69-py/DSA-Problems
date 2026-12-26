@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0007-reverse-integer](https://github.com/Aryansahu69-py/DSA-Problems/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/Aryansahu69-py/DSA-Problems/tree/master/0009-palindrome-number) |
 | [0189-rotate-array](https://github.com/Aryansahu69-py/DSA-Problems/tree/master/0189-rotate-array) |
+| [0231-power-of-two](https://github.com/Aryansahu69-py/DSA-Problems/tree/master/0231-power-of-two) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Aryansahu69-py/DSA-Problems/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0509-fibonacci-number](https://github.com/Aryansahu69-py/DSA-Problems/tree/master/0509-fibonacci-number) |
 | [0672-bulb-switcher-ii](https://github.com/Aryansahu69-py/DSA-Problems/tree/master/0672-bulb-switcher-ii) |
@@ -80,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Recursion
 |  |
 | ------- |
+| [0231-power-of-two](https://github.com/Aryansahu69-py/DSA-Problems/tree/master/0231-power-of-two) |
 | [0509-fibonacci-number](https://github.com/Aryansahu69-py/DSA-Problems/tree/master/0509-fibonacci-number) |
 ## Memoization
 |  |
@@ -112,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0231-power-of-two](https://github.com/Aryansahu69-py/DSA-Problems/tree/master/0231-power-of-two) |
 | [0672-bulb-switcher-ii](https://github.com/Aryansahu69-py/DSA-Problems/tree/master/0672-bulb-switcher-ii) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/Aryansahu69-py/DSA-Problems/tree/master/3513-number-of-unique-xor-triplets-i) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/Aryansahu69-py/DSA-Problems/tree/master/3644-maximum-k-to-sort-a-permutation) |
