@@ -50,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3842-toggle-light-bulbs](https://github.com/Aryansahu69-py/DSA-Problems/tree/master/3842-toggle-light-bulbs) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Aryansahu69-py/DSA-Problems/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/Aryansahu69-py/DSA-Problems/tree/master/3876-construct-uniform-parity-array-ii) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Aryansahu69-py/DSA-Problems/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Sorting
 |  |
 | ------- |
@@ -194,6 +195,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1732-find-the-highest-altitude](https://github.com/Aryansahu69-py/DSA-Problems/tree/master/1732-find-the-highest-altitude) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Aryansahu69-py/DSA-Problems/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Depth-First Search
 |  |
 | ------- |
